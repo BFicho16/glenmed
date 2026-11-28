@@ -1,7 +1,6 @@
 name: Deploy preview site
+# Run by hand once Pages is available (public repo or paid plan).
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
